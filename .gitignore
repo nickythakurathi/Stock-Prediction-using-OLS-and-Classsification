@@ -1,0 +1,10 @@
+# data files (licensed / large)
+*.csv
+
+# mac + python
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+
+# outputs
+results/figures/*.png
